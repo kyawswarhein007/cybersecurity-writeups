@@ -1,0 +1,33 @@
+First in the challenge, we are given a jpg file which is the only clue.
+So, I dag up the meta-data from the jpg file using the exiftool command.
+
+From the first clue, I found author who is OWoodflint.
+
+Q.1 What is this user's avatar of?
+To answer the first question, I looked up in google and found X and blog with same name, OWoodflint. And here’s the user’s avatar: Cat
+
+
+
+Q.2 What city is this person in?
+To finid out the city, I used GPS data from meta-data of the image. After looking up google, I found out the GPS is from London.
+
+Q.3 What is the SSID of the WAP he connected to?
+From the X post, OWoodflint posted that he has free wifi with Bssid. So, I looked up in WiGLE.net and here’s what I have found out: UnileverWiFi
+
+Q.4 What is his personal email address?
+After looking up in Google, github is one of the places to find out. There seems to be posting about email address and wordpress which is another clue for the next question. The answer of this question is OWoodflint@gmail.com
+
+Q.5 What site did you find his email address on?
+As for this question, the answer is already in previous question, which is GitHub.
+
+
+
+Q6. Where has he gone on holiday?
+After going through wordpress, the answer is written in plain text, which is New York.
+
+
+
+Lastly for the last question:
+Q7. What is the person's password?
+
+I investigated the view-source code and inspected the paragraph which is written in white colour font. So I deselected the color as shown in the picture and here is the password hidden in plain sight which is pennYDr0pper.!
